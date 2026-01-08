@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# YOLO / ML outputs
+runs/
+weights/
+*.pt
+
+# Dataset
+dataset/
+ANPR2-8/
+
+# Videos
+*.mp4
+
+# Databases
+*.db
+
+# Excel files
+*.xlsx
